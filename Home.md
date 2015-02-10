@@ -5,4 +5,5 @@
 
 
 ## Other notes
+[User Story Template](https://github.com/deobhushan88/fleaparking/wiki/User-Story-Template)  
 
