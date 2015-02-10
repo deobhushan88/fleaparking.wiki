@@ -22,3 +22,12 @@ As as user, I want to register unique username (email address), password, phone 
 - [ ] Web service built to register a new user with the system which has inputs and outputs as detailed in the API doc.
 
 ----
+Common:
+
+**Description**
+As a user, I want to recover my forgotten password, so that I can continue using the system.
+
+**Acceptance Criteria**
+- [ ] UI on App
+- [ ] Backend service
+- [ ] Testing
