@@ -1,3 +1,14 @@
+**Logo**  
+![Parket Logo](https://drive.google.com/file/d/0B7wl9yNGStkyV0pLTjNBaFFXa0E/view?usp=sharing)  
+
+**Logo on Launcher and Action Bar**  
+![Parket Logo Gallery](https://drive.google.com/file/d/0B7wl9yNGStkySmtmWFp6akhMekU/view?usp=sharing)  
+
+**Color Palette**  
+![Color Palette](https://drive.google.com/file/d/0B7wl9yNGStkyem9Temg2R3lSXzQ/view?usp=sharing)
+
+
+**Scratchpad**  
 Register a new user #4  
 Provide credit card information to pay for parking space #8  
 Recover forgotten password #10   
@@ -39,7 +50,6 @@ Check in to parking space #33
 Check out of a parking space #34  
 Notification to parker when rented parking space time is about to expire #37  
 Parking history for the parker #39  
-
 
 
 
