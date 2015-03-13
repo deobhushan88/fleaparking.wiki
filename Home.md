@@ -5,4 +5,8 @@
 
 [User Story Template](https://github.com/deobhushan88/fleaparking/wiki/User-Story-Template)  
 
-## Check other pages from the sidebar
+## APIs  
+[Parking Space Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Parking-Space-Endpoint)  
+
+## UI
+[UI Design](https://github.com/deobhushan88/fleaparking/wiki/UI-Design)  
