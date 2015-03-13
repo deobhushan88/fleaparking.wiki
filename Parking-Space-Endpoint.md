@@ -1,5 +1,5 @@
 **Title**  
-### Add a Parking Space    
+Add a Parking Space    
 
 **URL Structure**  
 `/users/parkingspace/`   
@@ -45,7 +45,8 @@ Do it Later
 
 Some features of this call still needs to be decided like authentication, Photo upload,format for geoLat,geoLong etc.
 
-### Make your parkingspace available  
+**Title**  
+Make your parkingspace available   
 
 **URL Structure**  
 `/users/parkingspace/:pid`   
@@ -80,5 +81,3 @@ Do it Later
 
 **Additional Notes**  
 None
-
-## Other notes
