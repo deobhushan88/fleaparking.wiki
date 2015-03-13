@@ -1,11 +1,11 @@
 **Logo**  
-![Parket Logo](https://drive.google.com/file/d/0B7wl9yNGStkyV0pLTjNBaFFXa0E/view?usp=sharing)  
+![Parket Logo](https://drive.google.com/uc?export=download&id=0B7wl9yNGStkyV0pLTjNBaFFXa0E)
 
 **Logo on Launcher and Action Bar**  
-![Parket Logo Gallery](https://drive.google.com/file/d/0B7wl9yNGStkySmtmWFp6akhMekU/view?usp=sharing)  
+![Parket Logo Gallery](https://drive.google.com/uc?export=download&id=0B7wl9yNGStkySmtmWFp6akhMekU)  
 
 **Color Palette**  
-![Color Palette](https://drive.google.com/file/d/0B7wl9yNGStkyem9Temg2R3lSXzQ/view?usp=sharing)
+![Color Palette](https://drive.google.com/uc?export=download&id=0B7wl9yNGStkyem9Temg2R3lSXzQ)
 
 
 **Scratchpad**  
