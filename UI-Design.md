@@ -1,3 +1,6 @@
+**UI Prototype**  
+https://live.uxpin.com/8fc049ac7f3cdb0e2bb67ba21e2884fbc628fac9#/pages/17170441  
+
 **Logo**  
 ![Parket Logo](https://drive.google.com/uc?export=download&id=0B7wl9yNGStkyV0pLTjNBaFFXa0E)
 
@@ -6,9 +9,6 @@
 
 **Color Palette**  
 ![Color Palette](https://drive.google.com/uc?export=download&id=0B7wl9yNGStkyem9Temg2R3lSXzQ)  
-
-**UI Prototype**  
-https://live.uxpin.com/8fc049ac7f3cdb0e2bb67ba21e2884fbc628fac9#/pages/17170441
 
 
 **Scratchpad**  
