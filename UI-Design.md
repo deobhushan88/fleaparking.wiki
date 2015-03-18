@@ -5,7 +5,10 @@
 ![Parket Logo Gallery](https://drive.google.com/uc?export=download&id=0B7wl9yNGStkySmtmWFp6akhMekU)  
 
 **Color Palette**  
-![Color Palette](https://drive.google.com/uc?export=download&id=0B7wl9yNGStkyem9Temg2R3lSXzQ)
+![Color Palette](https://drive.google.com/uc?export=download&id=0B7wl9yNGStkyem9Temg2R3lSXzQ)  
+
+**UI Prototype**  
+https://live.uxpin.com/8fc049ac7f3cdb0e2bb67ba21e2884fbc628fac9#/pages/17170441
 
 
 **Scratchpad**  
