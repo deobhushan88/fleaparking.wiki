@@ -73,7 +73,7 @@ _Required:_
 parkingSpaceAvailabilityFlag : [Boolean],  
 startDateTime : [String],  
 endDateTime : [String],  
-parkingSpaceRate : [Float],  
+parkingSpaceRate : [Float]  
 }  
 
 ``` 
@@ -82,11 +82,19 @@ HTTP Code : 200 OK
 Response: `{ status : "[action from URL] DONE" }`  
 
 **Error Response**  
+HTTP Code : 401 Unauthorized (The response MUST include a WWW-Authenticate header field)  
+
 HTTP Code: 400 Bad Request  
-Response: `{status: "Booking Incomplete" }`  
+Response: `{status: "Incorrect Information Provided" }`  
+
+HTTP Code : 500 Internal Server Error
   
 **Test call in Java or Curl**  
-Do it Later
+TBD
 
 **Additional Notes**  
-None
+- ISO 8601 format to be used for date, time.  
+- In terms of queries on the DB, needs to be checked if it is better to store as DateTime or date and time separately.  
+- Requires the user (self) to be authenticated.  
+
+
