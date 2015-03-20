@@ -2,7 +2,7 @@
 Add a Parking Space    
 
 **URL Structure**  
-`/users/self/parkingspaces/`   
+`/users/self/parkingspaces`   
 
 **HTTP Method**  
 `POST`    
