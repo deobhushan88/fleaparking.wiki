@@ -49,7 +49,8 @@ parkingSpaces : [
       parkingSpaceRate : [Float],  
       startDateTime : [String],  
       endDateTime : [String],  
-      parkingSpacePhoto : [String]  
+      parkingSpacePhoto : [String],  
+      parkingSpaceDescription : [String]  
     },  
     .  
     .  
