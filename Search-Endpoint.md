@@ -8,7 +8,7 @@ Search for parking spaces around me or a specified address.
 `GET`    
 
 **URL Parameters**  
-> Case 1 : Search around me 
+> Case 1 : Search around me  
 _Required:_  
 ```
 action : "searchAroundMe"
@@ -20,7 +20,7 @@ maxRate : [Float],
 range : [Float]  
 ```  
 
-> Case 2 : Search around a given address
+> Case 2 : Search around a given address  
 _Required:_  
 ```
 action : "searchAroundAddress"
