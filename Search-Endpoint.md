@@ -39,9 +39,9 @@ HTTP Code : 200 OK
 Response:  
 ```
 {  
+count : [Integer],  
 parkingSpaces : [
     {  
-      count : [Integer],  
       parkingSpaceId : [String],  
       parkingSpaceOwnerId : [String],  
       parkingSpaceAddress : [String],  
