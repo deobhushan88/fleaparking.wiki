@@ -6,7 +6,9 @@
 [User Story Template](https://github.com/deobhushan88/fleaparking/wiki/User-Story-Template)  
 
 ## APIs  
-[Parking Space Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Parking-Space-Endpoint)  
+[Parking Spaces Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Parking-Space-Endpoint)  
+[Search Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Search-Endpoint)  
+[Bookings Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Bookings-Endpoint)  
 
 ## UI
 [UI Design](https://github.com/deobhushan88/fleaparking/wiki/UI-Design)  
