@@ -56,11 +56,10 @@ Check in OR Check out of a parking space.
 `POST`  
 
 **URL Parameters**  
-_Required:_  
-`action : "checkIn" OR "checkOut"`
+None  
 
 **Data Parameters**  
-None  
+`{ action : "checkIn" OR "checkOut" }`   
  
 **Success Response**    
 HTTP Code : 200 OK  
