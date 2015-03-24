@@ -64,12 +64,12 @@ Make parking space available for specified time and rate.
 `POST`  
 
 **URL Parameters**  
-_Required:_  
-`action : "parkingSpaceEnable" OR "parkingSpaceDisable" OR "parkingSpaceTimeChange" OR "parkingSpaceRateChange"`  
+None  
 
 **Data Parameters**  
 ```
 {
+action : "parkingSpaceEnable" OR "parkingSpaceDisable" OR "parkingSpaceTimeChange" OR "parkingSpaceRateChange"
 parkingSpaceAvailabilityFlag : [Boolean],  
 startDateTime : [String],  
 endDateTime : [String],  
