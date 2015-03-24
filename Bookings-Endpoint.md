@@ -57,7 +57,7 @@ Check in OR Check out of a parking space.
 
 **URL Parameters**  
 _Required:_  
-`action : "checkIn" OR "checkOut"
+`action : "checkIn" OR "checkOut"`
 
 **Data Parameters**  
 None  
