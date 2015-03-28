@@ -5,9 +5,12 @@ Search for parking spaces around me or a specified address.
 `/search`   
 
 **HTTP Method**  
-`GET`    
+`POST` (using POST for authentication reasons)    
 
 **URL Parameters**  
+None  
+
+**Data Parameters**  
 > Case 1 : Search around me  
 _Required:_  
 ```
@@ -29,10 +32,7 @@ queryStartDateTime : [String],
 queryStopDateTime : [String],  
 maxRate : [Float],  
 range : [Float]  
-```
-
-**Data Parameters**  
-None  
+```  
 
 **Success Response**    
 HTTP Code : 200 OK  
