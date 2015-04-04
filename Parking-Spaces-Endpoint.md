@@ -38,7 +38,7 @@ parkingSpaceId : [String]
 ```  
 
 **Error Response**  
-HTTP Code : 404 Not Found  
+HTTP Code : 400 Bad Request  
 Response : `{status : "insufficient information provided" OR "authentication failure"}`  
 
 HTTP Code : 500 Internal Server Error  
@@ -82,7 +82,7 @@ HTTP Code : 200 OK
 Response: `{ status : "[action from URL] DONE" }`  
 
 **Error Response**  
-HTTP Code: 404 Not Found
+HTTP Code: 400 Bad Request  
 Response: `{status: "incorrect information provided" OR "authentication failure"}`  
 
 HTTP Code : 500 Internal Server Error  
