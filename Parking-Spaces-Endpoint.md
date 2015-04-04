@@ -12,7 +12,8 @@ None
 
 **Data Parameters**  
 ```
-{  
+{
+idToken : [String],    
 parkingSpaceLabel : [String],  
 parkingSpaceDescription : [String],  
 addrLine1 : [String],  
@@ -37,12 +38,10 @@ parkingSpaceId : [String]
 ```  
 
 **Error Response**  
-HTTP Code : 401 Unauthorized (The response MUST include a WWW-Authenticate header field)  
+HTTP Code : 404 Not Found  
+Response : `{status : "insufficient information provided" OR "authentication failure"}`  
 
-HTTP Code : 400 Bad Request  
-Response : `{error : "Insufficient Information Provided"}`  
-
-HTTP Code : 500 Internal Server Error
+HTTP Code : 500 Internal Server Error  
   
 **Test call in Java or Curl**  
 TBD  
@@ -68,7 +67,8 @@ None
 
 **Data Parameters**  
 ```
-{
+{  
+idToken : [String],  
 action : "parkingSpaceEnable" OR "parkingSpaceDisable" OR "parkingSpaceTimeChange" OR "parkingSpaceRateChange"
 parkingSpaceAvailabilityFlag : [Boolean],  
 startDateTime : [String],  
@@ -82,12 +82,10 @@ HTTP Code : 200 OK
 Response: `{ status : "[action from URL] DONE" }`  
 
 **Error Response**  
-HTTP Code : 401 Unauthorized (The response MUST include a WWW-Authenticate header field)  
+HTTP Code: 404 Not Found
+Response: `{status: "incorrect information provided" OR "authentication failure"}`  
 
-HTTP Code: 400 Bad Request  
-Response: `{status: "Incorrect Information Provided" }`  
-
-HTTP Code : 500 Internal Server Error
+HTTP Code : 500 Internal Server Error  
   
 **Test call in Java or Curl**  
 TBD
