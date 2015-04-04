@@ -13,7 +13,8 @@ None
 **Data Parameters**  
 > Case 1 : Search around me  
 _Required:_  
-```
+```  
+idToken : [String]  
 action : "searchAroundMe"
 userLat : [Float],  
 userLong : [Float],  
@@ -25,7 +26,8 @@ range : [Float]
 
 > Case 2 : Search around a given address  
 _Required:_  
-```
+```  
+idToken : [String]  
 action : "searchAroundAddress"
 address : [String],    
 queryStartDateTime : [String],  
@@ -64,9 +66,9 @@ parkingSpaces : [
 **Error Response**  
 
 HTTP Code : 400 Bad Request  
-Response : `{error : "Insufficient Information Provided"}`  
+Response : `{error : "insufficient information provided" OR "authentication failure"}`  
 
-HTTP Code : 500 Internal Server Error
+HTTP Code : 500 Internal Server Error  
   
 **Test call in Java or Curl**  
 TBD  
