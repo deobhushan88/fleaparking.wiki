@@ -13,6 +13,7 @@ None
 **Data Parameters**  
 ```  
 {  
+idToken : [String],  
 parkingSpaceId : [String],    
 parkingSpaceOwnerId : [String],  
 bookingStartDateTime : [String],  
@@ -30,10 +31,8 @@ bookingId : [String]
 ```  
 
 **Error Response**  
-HTTP Code : 401 Unauthorized (The response MUST include a WWW-Authenticate header field)  
-
 HTTP Code : 400 Bad Request  
-Response : `{error : "Insufficient Information Provided"}`  
+Response : `{status : "insufficient information provided" OR "authentication failure"}`  
 
 HTTP Code : 500 Internal Server Error
   
@@ -59,17 +58,20 @@ Check in OR Check out of a parking space.
 None  
 
 **Data Parameters**  
-`{ action : "checkIn" OR "checkOut" }`   
+```  
+{   
+    idToken : [String],  
+    action : "checkIn" OR "checkOut"  
+}    
+```   
  
 **Success Response**    
 HTTP Code : 200 OK  
 Response: `{ status : "[action from URL] DONE" }`  
 
 **Error Response**  
-HTTP Code : 401 Unauthorized (The response MUST include a WWW-Authenticate header field)  
-
 HTTP Code: 400 Bad Request  
-Response: `{ status: "Incorrect Information Provided" }`  
+Response: `{ status: "incorrect information provided" OR "authentication failure"}`  
 
 HTTP Code : 500 Internal Server Error
   
