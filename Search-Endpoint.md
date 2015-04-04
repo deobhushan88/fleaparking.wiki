@@ -66,7 +66,7 @@ parkingSpaces : [
 **Error Response**  
 
 HTTP Code : 400 Bad Request  
-Response : `{error : "insufficient information provided" OR "authentication failure"}`  
+Response : `{status : "insufficient information provided" OR "authentication failure"}`  
 
 HTTP Code : 500 Internal Server Error  
   
