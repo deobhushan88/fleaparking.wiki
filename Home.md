@@ -1,10 +1,5 @@
 # Welcome to the fleaparking wiki!
 
-## Templates
-[API Documentation Template](https://github.com/deobhushan88/fleaparking/wiki/API-Documentation-Template)  
-
-[User Story Template](https://github.com/deobhushan88/fleaparking/wiki/User-Story-Template)  
-
 ## APIs  
 [Parking Spaces Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Parking-Spaces-Endpoint)  
 [Search Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Search-Endpoint)  
@@ -13,4 +8,11 @@
 
 ## UI
 [UI Design](https://github.com/deobhushan88/fleaparking/wiki/UI-Design)  
+
+## Templates
+[API Documentation Template](https://github.com/deobhushan88/fleaparking/wiki/API-Documentation-Template)  
+[User Story Template](https://github.com/deobhushan88/fleaparking/wiki/User-Story-Template)  
+
+## Misc  
+[Useful Links](https://github.com/deobhushan88/fleaparking/wiki/Useful-Links)
 
