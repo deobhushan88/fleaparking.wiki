@@ -62,17 +62,17 @@ Response:
     status : "authenticated"  
     expiry : [String]    
 }  
+```  
 
 **Error Response**  
 HTTP Code: 400 Bad Request  
 Response:  
 ```  
 {  
-    status: "getting auth token from google failed"  
-         OR "authenticated"  
-         OR "invalid clientId in token"  
-         OR "invalid token"  
-         OR "token missing"  
+    status: "getting auth token from google failed"  // failure in getting access, refresh token from Google  
+         OR "invalid clientId in token"              // the clientId in the token is invalid -> illegal request  
+         OR "invalid token"                          // outdated or illegal token as cannot be verified  
+         OR "token missing"                          // token not sent with the POST request
 }  
 ```  
 
