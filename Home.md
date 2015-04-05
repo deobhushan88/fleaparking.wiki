@@ -9,27 +9,8 @@
 [Parking Spaces Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Parking-Spaces-Endpoint)  
 [Search Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Search-Endpoint)  
 [Bookings Endpoint](https://github.com/deobhushan88/fleaparking/wiki/Bookings-Endpoint)  
+[Authentication Endpoints](https://github.com/deobhushan88/fleaparking/wiki/Authentication-Endpoints)  
 
 ## UI
 [UI Design](https://github.com/deobhushan88/fleaparking/wiki/UI-Design)  
-
-## Sprints  
-### Sprint1  
-
-
-### Sprint2  
-
-
-### Sprint3  
-
-
-### Sprint4  
-
-
-### Sprint5  
-
-
-### Sprint6  
-
-
 
