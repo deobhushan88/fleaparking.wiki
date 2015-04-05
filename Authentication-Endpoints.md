@@ -55,7 +55,7 @@ _Required_:
 ```  
 
 **Success Response**    
-HTTP Code : 200 OK
+HTTP Code : 200 OK  
 Response:  
 ```  
 {  
