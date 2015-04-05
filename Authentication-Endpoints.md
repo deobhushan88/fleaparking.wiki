@@ -1,5 +1,5 @@
 **Title**  
-Authenticating the user against Google credentials.  
+Client (Android app) checks if user needs authentication.  
 
 **URL Structure**  
 `/auth`  
@@ -14,21 +14,29 @@ None
 None  
 
 **Success Response**    
-HTTP Code : 302 Found (redirection URI SHOULD be given by the Location field in the response header)    
+HTTP Code : 200 OK  
+
+Response:  
+```  
+{  
+    scopes : "plus_login",  
+    has_refresh_token : false  
+}  
+```  
 
 **Error Response**  
-Handled by Google  
+None  
   
 **Test call in Java or Curl**  
 TBD  
 
 **Additional Notes**  
-- The location field in the header, in this case will be set to Google's authorization page. On this page the user will enter their Google credentials and then give permissions. After this, Google will send a 302 redirect to our specified callback URL (this endpoint is defined below).
+None  
 
 ----
 
 **Title**  
-Callback endpoint : once user is authenticated and has given permissions, Google will redirect the app to this endpoint.
+Here is where we verify the received idToken to authenticate the user. Currently, we also use the code received and exchange it for access and refresh tokens from Google, although we do not use these 2 tokens in our application.  
 
 **URL Structure**  
 `/auth/callback`   
@@ -37,21 +45,36 @@ Callback endpoint : once user is authenticated and has given permissions, Google
 `GET`  
 
 **URL Parameters**  
-_Required:_  
-`code : [String]`
+None  
 
 **Data Parameters**  
-None  
+_Required_:  
+```  
+    serverAuthCode : [String]  
+    idToken : [String]  
+```  
 
 **Success Response**    
 HTTP Code : 200 OK
-Response: TBD  
+Response:  
+```  
+{  
+    status : "authenticated"  
+    expiry : [String]    
+}  
 
 **Error Response**  
-HTTP Code : 401 Unauthorized (The response MUST include a WWW-Authenticate header field)  
-
 HTTP Code: 400 Bad Request  
-Response: `{status: "Incorrect Information Provided" }`  
+Response:  
+```  
+{  
+    status: "getting auth token from google failed"  // failure in getting access, refresh token from google  
+         OR "authenticated"                          // 
+         OR "invalid clientId in token"  
+         OR "invalid token"  
+         OR "token missing"  
+}  
+```  
 
 HTTP Code : 500 Internal Server Error
   
