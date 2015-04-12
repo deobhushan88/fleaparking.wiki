@@ -28,8 +28,9 @@ range : [Float]
 _Required:_  
 ```  
 idToken : [String]  
-action : "searchAroundAddress"
-address : [String],    
+action : "searchAroundAddress"  
+userLat : [Float],  
+userLong : [Float],      
 queryStartDateTime : [String],  
 queryStopDateTime : [String],  
 maxRate : [Float],  
@@ -54,7 +55,8 @@ parkingSpaces : [
       startDateTime : [String],  
       endDateTime : [String],  
       parkingSpacePhoto : [String],  
-      parkingSpaceDescription : [String]  
+      parkingSpaceDescription : [String],  
+      qrCode : [String]  
     },  
     .  
     .  
