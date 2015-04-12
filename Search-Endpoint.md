@@ -46,7 +46,6 @@ count : [Integer],
 parkingSpaces : [
     {  
       parkingSpaceId : [String],  
-      parkingSpaceOwnerId : [String],  
       parkingSpaceAddress : [String],  
       parkingSpaceLat : [Float],  
       parkingSpaceLong : [Float],  
