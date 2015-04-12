@@ -20,7 +20,6 @@ userLat : [Float],
 userLong : [Float],  
 queryStartDateTime : [String],  
 queryStopDateTime : [String],  
-maxRate : [Float],  
 range : [Float]  
 ```  
 
@@ -33,7 +32,6 @@ userLat : [Float],
 userLong : [Float],      
 queryStartDateTime : [String],  
 queryStopDateTime : [String],  
-maxRate : [Float],  
 range : [Float]  
 ```  
 
