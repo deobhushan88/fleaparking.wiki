@@ -15,7 +15,6 @@ None
 {  
 idToken : [String],  
 parkingSpaceId : [String],    
-parkingSpaceOwnerId : [String],  
 bookingStartDateTime : [String],  
 bookingEndDateTime : [String]  
 }  
