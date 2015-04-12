@@ -50,7 +50,7 @@ TBD
 - Currently, 1 photo will be sent in Base64 encoding for storing in database as a string.  
 - Format with suitable accuracy must be selected for storing lat and long.  
 - Requires the user (self) to be authenticated.  
-
+- At this point, back-end needs to generate a QrCode String and associate it with this parking space in database and send a QR code image as an email to the user.  
 ----
 
 **Title**  
