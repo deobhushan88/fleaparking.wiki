@@ -2,7 +2,6 @@ Source: http://www.w3.org/TR/NOTE-datetime
 
 We will use the following format while passing values between app and backend, which indicates date, time and time zone indicator:  
 ```  
-__Example :__ 
 Complete date plus hours, minutes and seconds:  
       YYYY-MM-DDThh:mm:ssTZD (eg 1997-07-16T19:20:30+01:00)  
 ```  
