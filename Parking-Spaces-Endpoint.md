@@ -129,8 +129,12 @@ parkingSpaceAddress : [String],
 disabledParkingFlag : [Boolean],  
 parkingSpacePhoto : [String],  
 parkingSpaceLat : [Float],  
-parkingSpaceLong : [Float]  
-}
+parkingSpaceLong : [Float],  
+parkingSpaceAvailabilityFlag : [Boolean],  
+startDateTime : [String],  
+endDateTime : [String],  
+parkingSpaceRate : [Float]  
+}  
 ```  
 
 **Error Response**  
