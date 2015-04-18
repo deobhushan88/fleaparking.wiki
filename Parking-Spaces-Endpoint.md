@@ -125,12 +125,7 @@ Response:
 parkingSpaceId : [String],  
 parkingSpaceLabel : [String],  
 parkingSpaceDescription : [String],  
-addrLine1 : [String],  
-addrLine2 : [String],  
-city : [String],  
-state : [String],  
-country : [String],  
-zip : [Integer],  
+parkingSpaceAddress : [String],  
 disabledParkingFlag : [Boolean],  
 parkingSpacePhoto : [String],  
 parkingSpaceLat : [Float],  
@@ -148,4 +143,5 @@ HTTP Code : 500 Internal Server Error
 TBD  
 
 **Additional Notes**  
+- The parkingSpaceAddress field that is returned, is a careful concatenation of all the address fields available with the backend.  
 - Requires the user (self) to be authenticated.  
