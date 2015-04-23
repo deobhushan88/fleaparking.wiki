@@ -122,18 +122,25 @@ HTTP Code : 200 OK
 Response:  
 ```  
 {  
-parkingSpaceId : [String],  
-parkingSpaceLabel : [String],  
-parkingSpaceDescription : [String],  
-parkingSpaceAddress : [String],  
-disabledParkingFlag : [Boolean],  
-parkingSpacePhoto : [String],  
-parkingSpaceLat : [Float],  
-parkingSpaceLong : [Float],  
-parkingSpaceAvailabilityFlag : [Boolean],  
-startDateTime : [String],  
-endDateTime : [String],  
-parkingSpaceRate : [Float]  
+count : [Integer],  
+parkingSpaces : [  
+    {  
+        parkingSpaceId : [String],  
+        parkingSpaceLabel : [String],  
+        parkingSpaceDescription : [String],  
+        parkingSpaceAddress : [String],  
+        disabledParkingFlag : [Boolean],  
+        parkingSpacePhoto : [String],  
+        parkingSpaceLat : [Float],  
+        parkingSpaceLong : [Float],  
+        parkingSpaceAvailabilityFlag : [Boolean],  
+        startDateTime : [String],  
+        endDateTime : [String],  
+        parkingSpaceRate : [Float]  
+    }  
+    .  
+    .  
+    ]  
 }  
 ```  
 
