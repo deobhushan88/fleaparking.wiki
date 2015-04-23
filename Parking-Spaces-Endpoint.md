@@ -156,10 +156,10 @@ TBD
 **Additional Notes**  
 - The parkingSpaceAddress field that is returned, is a careful concatenation of all the address fields available with the backend.  
 - When a parking space is first added, the default values for some fields are to be set as follows:  
-'''  
+```  
         parkingSpaceAvailabilityFlag : false  
         startDateTime : ""  
         endDateTime : ""  
         parkingSpaceRate : 0.0  
-'''  
+```  
 - Requires the user (self) to be authenticated.  
