@@ -158,8 +158,8 @@ TBD
 - When a parking space is first added, the default values for some fields are to be set as follows:  
 ```  
         parkingSpaceAvailabilityFlag : false  
-        startDateTime : ""  
-        endDateTime : ""  
+        startDateTime : ""/empty datetime  
+        endDateTime : ""/empty datetime  
         parkingSpaceRate : 0.0  
 ```  
 - Requires the user (self) to be authenticated.  
